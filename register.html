@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="shortcut icon" href="assets/icon/logo2.png" type="image/x-icon">
+    <title>Register | Ayo Cerita!</title>
+    <style>
+        input[type=number]::-webkit-inner-spin-button, 
+        input[type=number]::-webkit-outer-spin-button { 
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            margin: 0; 
+        }
+    </style>
+</head>
+<body style="background-color: #fff640;">
+    <!-- nav start -->
+    <nav class="navbar navbar-expand-sm navbar-dark sticky-top bg-black px-3" style="font-family: 'poppins';">
+        <div class="container-fluid">
+            <a href="index.html">
+                <img src="assets/icon/logo.png" alt="..." style="width: 150px;">
+            </a>
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+            <div class="col d-flex">
+                <ul class="navbar-nav mx-auto gap-4 mt-2 mt-lg-0 fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" aria-current="page">Beranda<span class="visually-hidden">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#layanan">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#tentangKami">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#artikel">Artikel</a>
+                    </li>
+                </ul>
+            </div>
+            <form class="d-flex my-2 my-lg-0">
+                <a href="login.html" class="btn my-2 my-sm-0 px-4 fw-semibold" style="color: black; background-color: #fff640;">Masuk</a>
+            </form>
+        </div>
+    </div>
+    </nav>
+    <!-- nav end -->
+
+    <!-- login start -->
+    <div class="container my-3">
+        <div class="row">
+            <div class="col my-5 d-flex justify-content-center">
+                <div class="card px-3 pt-5" style="width: 500px; border-radius: 40px;">
+                    <div class="card-body">
+                        <h2 class="card-title text-center mb-4 fw-bold text-uppercase" style="font-family: 'poppins';">Selamat Datang!</h2>
+                        <form action="">
+                            <div class="mb-0">
+                                <label for="nama" class="form-label fw-bold fs-5 ms-1 mt-2">Nama</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control border-dark" style="border-radius: 20px;" id="nama" aria-label="nama" placeholder="Masukkan Nama Anda">
+                                </div>
+                            </div>
+                            <div class="mb-0">
+                                <label for="umur" class="form-label fw-bold fs-5 ms-1 mt-2">Umur</label>
+                                <div class="input-group">
+                                    <input type="number" max="100" class="form-control border-dark" style="border-radius: 20px;" id="umur" aria-label="umur" placeholder="Masukkan Umur Anda">
+                                </div>
+                            </div>
+                            <div class="mb-0">
+                                <label for="username" class="form-label fw-bold fs-5 ms-1 mt-2">Username</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control border-dark" style="border-radius: 20px;" id="username" aria-label="username" placeholder="Masukkan Username Anda">
+                                </div>
+                            </div>
+                            <div class="mb-0">
+                                <label for="email" class="form-label fw-bold fs-5 ms-1 mt-2">Email</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control border-dark" style="border-radius: 20px;" id="email" aria-label="email" placeholder="email@example.com">
+                                </div>
+                            </div>
+                            <div class="mb-1">
+                                <label for="password" class="form-label fw-bold fs-5 ms-1 mt-2">Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="password" class="form-control border-dark" style="border-bottom-left-radius: 20px; border-top-left-radius: 20px; border-right: none;" id="password">
+                                    <span class="input-group-text border-dark" style="background-color: #ffffff; border-top-right-radius: 20px; border-bottom-right-radius: 20px;" id="basic-addon" onclick="showPW()"><img src="assets/icon/close-eye.png" alt="..." style="width: 20px;" id="eye-icon"></span>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="confirmPassword" class="form-label fw-bold fs-5 ms-1 mt-2">Konfirmasi Password</label>
+                                <div class="input-group">
+                                    <input type="password" id="confirmPassword" class="form-control border-dark" style="border-bottom-left-radius: 20px; border-top-left-radius: 20px; border-right: none;">
+                                    <span class="input-group-text border-dark" style="background-color: #ffffff; border-top-right-radius: 20px; border-bottom-right-radius: 20px;" id="basic-addon" onclick="showPW2()"><img src="assets/icon/close-eye.png" alt="..." style="width: 20px;" id="eye-icon2"></span>
+                                </div>
+                            </div>
+                            <div class="mb-2 mt-5 d-flex justify-content-center">
+                                <a href="login.html" class="btn py-2 px-5 fw-bold" style="color: #ffffff; background-color: #000000; border-radius: 20px;">Daftar</a>
+                            </div>
+                            <div class="mb-3 d-flex justify-content-center">
+                                <p class="fw-bold text-black">Sudah punya akun?</p>
+                                <a href="login.html" class="fw-bold text-decoration-none ms-1" style="color: #fff640;"><u style="color: #fff640;">Masuk</u></a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- login end -->
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script>
+        password = document.getElementById('password')
+        confirmPassword = document.getElementById('confirmPassword')
+        eyeIcon = document.getElementById('eye-icon')
+        eyeIcon2 = document.getElementById('eye-icon2')
+    
+        function showPW() {
+            if (password.type === "password") {
+                password.type = "text";
+                eyeIcon.src = "assets/icon/visible.png"
+            } else {
+                password.type = "password";
+                eyeIcon.src = "assets/icon/close-eye.png"
+            }
+        }
+
+        function showPW2() {
+            if (confirmPassword.type === "password") {
+                confirmPassword.type = "text";
+                eyeIcon2.src = "assets/icon/visible.png"
+            } else {
+                confirmPassword.type = "password";
+                eyeIcon2.src = "assets/icon/close-eye.png"
+            }
+        }
+    </script>
+</body>
+</html>
